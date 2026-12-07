@@ -8649,3 +8649,44 @@
 2026-12-06 15:15:40,974 [INFO] 📄 Report: /home/runner/work/soc-daily-intel/soc-daily-intel/reports/2026/12/2026-12-06.md
 2026-12-06 15:15:40,974 [INFO] 📊 Articles: 17 | Sources: 6
 2026-12-06 15:15:40,974 [INFO] ============================================================
+2026-12-07 18:28:46,459 [INFO] ============================================================
+2026-12-07 18:28:46,459 [INFO] 🛡️  SOC Daily Intelligence Feed — Starting Update
+2026-12-07 18:28:46,459 [INFO] ============================================================
+2026-12-07 18:28:46,459 [INFO] 📅 Report date: 2026-12-07
+2026-12-07 18:28:46,459 [INFO] Loaded 12 feed sources
+2026-12-07 18:28:46,459 [INFO] Fetching: The Hacker News (https://feeds.feedburner.com/TheHackersNews)
+2026-12-07 18:28:46,610 [INFO]   ✅ The Hacker News: 8 articles found
+2026-12-07 18:28:47,611 [INFO] Fetching: CISA Alerts (https://www.cisa.gov/cybersecurity-advisories/all.xml)
+2026-12-07 18:28:47,904 [INFO]   ✅ CISA Alerts: 0 articles found
+2026-12-07 18:28:48,906 [INFO] Fetching: Krebs on Security (https://krebsonsecurity.com/feed/)
+2026-12-07 18:28:48,978 [INFO]   ✅ Krebs on Security: 0 articles found
+2026-12-07 18:28:49,979 [INFO] Fetching: BleepingComputer (https://www.bleepingcomputer.com/feed/)
+2026-12-07 18:28:50,057 [INFO]   ✅ BleepingComputer: 14 articles found
+2026-12-07 18:28:51,058 [INFO] Fetching: Dark Reading (https://www.darkreading.com/rss.xml)
+2026-12-07 18:28:51,382 [INFO]   ✅ Dark Reading: 1 articles found
+2026-12-07 18:28:52,383 [INFO] Fetching: SecurityWeek (https://feeds.feedburner.com/securityweek)
+2026-12-07 18:28:52,551 [INFO]   ✅ SecurityWeek: 9 articles found
+2026-12-07 18:28:53,553 [INFO] Fetching: SANS ISC (https://isc.sans.edu/rssfeed.xml)
+2026-12-07 18:28:54,594 [INFO]   ✅ SANS ISC: 2 articles found
+2026-12-07 18:28:55,595 [INFO] Fetching: Naked Security (Sophos) (https://nakedsecurity.sophos.com/feed/)
+2026-12-07 18:28:56,236 [WARNING] Feed parse error for Naked Security (Sophos): <unknown>:2:3571: not well-formed (invalid token)
+2026-12-07 18:28:57,237 [INFO] Fetching: Schneier on Security (https://www.schneier.com/feed/atom/)
+2026-12-07 18:28:57,318 [INFO]   ✅ Schneier on Security: 1 articles found
+2026-12-07 18:28:58,318 [INFO] Fetching: US-CERT Current Activity (https://www.cisa.gov/uscert/ncas/current-activity.xml)
+2026-12-07 18:28:58,403 [INFO]   ✅ US-CERT Current Activity: 0 articles found
+2026-12-07 18:28:59,404 [INFO] Fetching: Packet Storm Security (https://rss.packetstormsecurity.com/)
+2026-12-07 18:28:59,583 [WARNING]   ❌ Connection error for Packet Storm Security
+2026-12-07 18:29:00,584 [INFO] Fetching: Threatpost (https://threatpost.com/feed/)
+2026-12-07 18:29:01,377 [INFO]   ✅ Threatpost: 0 articles found
+2026-12-07 18:29:02,379 [INFO] 
+📊 Fetched 19 articles from 6/12 sources
+2026-12-07 18:29:02,379 [INFO] Deduplication: 19 → 19 articles
+2026-12-07 18:29:02,379 [INFO] 📝 Generating daily report...
+2026-12-07 18:29:02,379 [INFO] Report saved: /home/runner/work/soc-daily-intel/soc-daily-intel/reports/2026/12/2026-12-07.md
+2026-12-07 18:29:02,380 [INFO] Updated LATEST.md
+2026-12-07 18:29:02,381 [INFO] Updated stats: 212 total reports, 5721 total articles
+2026-12-07 18:29:02,381 [INFO] 
+✅ Done! Report generated in 15.9s
+2026-12-07 18:29:02,381 [INFO] 📄 Report: /home/runner/work/soc-daily-intel/soc-daily-intel/reports/2026/12/2026-12-07.md
+2026-12-07 18:29:02,381 [INFO] 📊 Articles: 19 | Sources: 6
+2026-12-07 18:29:02,381 [INFO] ============================================================
