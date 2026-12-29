@@ -1,8 +1,8 @@
 {
   "first_report": "2026-05-09",
-  "last_report": "2026-12-28",
-  "total_reports": 233,
-  "total_articles_processed": 6286,
+  "last_report": "2026-12-29",
+  "total_reports": 234,
+  "total_articles_processed": 6311,
   "daily_log": [
     {
       "date": "2026-05-09",
@@ -1168,6 +1168,11 @@
       "date": "2026-12-28",
       "articles": 18,
       "sources": 6
+    },
+    {
+      "date": "2026-12-29",
+      "articles": 25,
+      "sources": 8
     }
   ]
 }
