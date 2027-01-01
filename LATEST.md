@@ -1,8 +1,8 @@
 # 🛡️ Latest SOC Intelligence Report
 
-📅 **Date**: 2026-12-31
+📅 **Date**: 2027-01-01
 
-👉 **[View Today's Full Report](reports/2026/12/2026-12-31.md)**
+👉 **[View Today's Full Report](reports/2027/01/2027-01-01.md)**
 
 ---
 
